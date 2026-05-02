@@ -1,0 +1,13 @@
+body {
+    background: #f4f6f9;
+}
+
+/* Card hover effect */
+.card:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+.navbar-brand {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
